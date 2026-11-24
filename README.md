@@ -18,7 +18,7 @@ I was writing code and winning hackathons long before the AI wave: 8 hackathon p
 
 **Now I'm all-in on [Your Next Tours](https://yournext.tours?utm_source=github&utm_medium=profile)**, built at [**First Point**](https://firstpoint.com.tr?utm_source=github&utm_medium=profile), a small team from Türkiye shipping its own iOS & Android apps. What I work on:
 
-- 📱 **Mobile apps & games**: iOS & Android, from everyday utilities to puzzle games
+- 📱 **Mobile apps**: everyday utilities for iOS & Android
 - 🤖 **AI agents & LLMs**: MCP integrations and AI features inside real products
 - 🔐 **Zero-knowledge & security**: o1js on Mina, smart contracts, web security
 
@@ -62,9 +62,28 @@ I was writing code and winning hackathons long before the AI wave: 8 hackathon p
 
 ### Tools I use
 
-<p>
-  <img src="./assets/tools.svg" height="48" alt="TypeScript, JavaScript, React, Node.js, Astro, Python, Go, Rust, Solidity, Docker, Linux, Cloudflare" />
-</p>
+<table>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td><img src="./assets/tools/mobile.svg" height="40" alt="React Native, Expo, Swift, Firebase" /></td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td><img src="./assets/tools/web.svg" height="40" alt="TypeScript, JavaScript, Astro, Next.js, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="./assets/tools/backend.svg" height="40" alt="Node.js, Python, Go, Rust, PostgreSQL" /></td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td><img src="./assets/tools/devops.svg" height="40" alt="Docker, Nginx, Linux, Cloudflare, AWS, Google Cloud" /></td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; Web3</b></td>
+    <td><img src="./assets/tools/ai.svg" height="40" alt="Model Context Protocol, Solidity" /></td>
+  </tr>
+</table>
 
 ### Writing
 

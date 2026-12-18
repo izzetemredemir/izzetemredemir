@@ -60,6 +60,20 @@ I was writing code and winning hackathons long before the AI wave: 8 hackathon p
 
 <p><a href="https://firstpoint.com.tr/apps?utm_source=github&utm_medium=profile">See all apps →</a></p>
 
+### Open source
+
+Lately I've been fixing correctness bugs in parsers, numeric libraries, interpreters and emulators, checking each one against a reference implementation or a public test suite. Merged so far:
+
+- **[ada](https://github.com/ada-url/ada)** (the URL parser in Node.js): [url_pattern hash handling](https://github.com/ada-url/ada/pull/1391), [`get_components()` for URLs without a host](https://github.com/ada-url/ada/pull/1393)
+- **[chibi-scheme](https://github.com/ashinn/chibi-scheme)**: [fixnum comparison overflow](https://github.com/ashinn/chibi-scheme/pull/1237), [`expt` of a ratio with a negative exponent](https://github.com/ashinn/chibi-scheme/pull/1238), [`exact` of 2^62](https://github.com/ashinn/chibi-scheme/pull/1239), [`bitwise-xor` on bignums](https://github.com/ashinn/chibi-scheme/pull/1240)
+- **[jiter](https://github.com/pydantic/jiter)** (Pydantic's JSON parser): [`-0` as negative zero](https://github.com/pydantic/jiter/pull/388)
+- **[clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser)**: [DISTINCT in parametric aggregates](https://github.com/AfterShip/clickhouse-sql-parser/pull/375)
+- **[hyparquet](https://github.com/hyparam/hyparquet)**: [column index bounds of null pages](https://github.com/hyparam/hyparquet/pull/240)
+- **[rbpf](https://github.com/qmonnet/rbpf)** (eBPF VM and JIT): [32-bit conditional jumps in the Cranelift JIT](https://github.com/qmonnet/rbpf/pull/178)
+- **[decimal.js](https://github.com/MikeMcl/decimal.js)**: [documentation fixes](https://github.com/MikeMcl/decimal.js/pull/303)
+
+[All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Aizzetemredemir+is%3Amerged+-user%3Aizzetemredemir)
+
 ### Tools I use
 
 <table>
